@@ -8,7 +8,7 @@
 ---
 
 ### Focus
-I combine **statistical modeling and Python/SQL analytics** with hands-on **full-stack software engineering** (`Node.js`, `TypeScript`, `React`, `MongoDB`, `AWS`). My goal is to ship reproducible data pipelines, tested ML code, and deployed web applications—not isolated notebooks.
+I combine **statistical modeling and Python/SQL analytics** with hands-on **full-stack software engineering** (`Node.js`, `TypeScript`, `React`, `MongoDB`, `AWS`). My goal is to ship reproducible data pipelines, tested ML code, and deployed web applications and not isolated notebooks.
 
 ### Core Technical Stack
 - **Data Science & ML:** Python (`pandas`, `NumPy`, `scikit-learn`, `scipy`), SQL, Plotly Dash, Statistical Testing, Feature Engineering
