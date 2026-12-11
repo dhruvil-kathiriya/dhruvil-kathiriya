@@ -1,49 +1,24 @@
-# 🚀 Dhruvil Kathiriya
-### Data Scientist & ML Engineer | Full-Stack Web Architecture
-📍 Berlin, Germany • 🌍 he/him  
-💼 [LinkedIn](https://linkedin.com/in/dhruvilkathiriya) 
-💻 [GitHub](https://github.com/dhruvil-kathiriya)
+### Dhruvil Kathiriya — MSc Data Science | Ex-Full-Stack Developer
+
+📍 **Berlin, Germany** · 🎓 **MSc Data Science** (Arden University, graduating May 2027)  
+💼 Open to **Werkstudent (Data Science / Analytics)**, **Master’s Thesis**, and **Junior Data Scientist** roles in Berlin.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-dhruvilkathiriya-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/dhruvilkathiriya)
 
 ---
 
-## 🎯 Profile Overview
+### Focus
+I combine **statistical modeling and Python/SQL analytics** with hands-on **full-stack software engineering** (`Node.js`, `TypeScript`, `React`, `MongoDB`, `AWS`). My goal is to ship reproducible data pipelines, tested ML code, and deployed web applications—not isolated notebooks.
 
-I am a Computer Science student and software engineer with **3+ years of development experience**, currently transitioning my career toward **Data Science and Machine Learning**. 
+### Core Technical Stack
+- **Data Science & ML:** Python (`pandas`, `NumPy`, `scikit-learn`, `scipy`), SQL, Plotly Dash, Statistical Testing, Feature Engineering
+- **Backend & Full-Stack:** TypeScript, JavaScript, Node.js, Express.js, React, Next.js, REST APIs, MongoDB
+- **Cloud & Engineering:** AWS, Git/GitHub, Automated Testing (`pytest`), Docker
 
-My core competitive advantage lies at the intersection of complex data modeling and full-stack engineering. While many data scientists train models that sit inside Jupyter Notebooks, I build **Intelligent Applications** combining robust data pipelines, statistical feature engineering, and predictive models with production-grade, scalable web architectures. 
-
-* **🔭 Currently exploring:** Production ML pipelines, edge computing inference, and custom API architectures for advanced AI models.
-* **🌱 Deep diving into:** Statistical modeling, feature engineering paradigms, and data validation structures using Python and SQL.
-
----
-
-## 🛠️ Unified Technical Arsenal
-
-### 📊 Data Science & Artificial Intelligence
-* **Languages:** Python (Pandas, NumPy, Scikit-Learn)
-* **Computer Vision:** Spatial feature engineering, structural facial landmark topology (`face-api.js`, TensorFlow client-side engine)
-* **Architectures:** Rule-based decision models, baseline regression/classification pipelines
-
-### 💻 Full-Stack Software Engineering
-* **Languages:** JavaScript (ES6+), HTML5, CSS3 / SCSS
-* **Backend Ecosystem:** Node.js, Express.js, RESTful API design, WebRTC (real-time data streaming)
-* **Frontend Frameworks:** Next.js (SSR / SSG optimization), React.js
-* **Databases & Storage:** SQL (Relational database query design), MongoDB / MongoDB Atlas (NoSQL)
-
----
-
-## 📊 2026 Optimization Roadmap
-
-To transition aggressively into Enterprise Data Science roles, my immediate technical roadmap is focused on upgrading my open-source profile from web frameworks to data pipelines:
-1. **Migrating Databases:** Porting storage architectures from NoSQL (MongoDB) to robust SQL relational analytical servers (PostgreSQL) to handle structured query optimizations.
-2. **Predictive Analytics:** Transitioning my web platforms to integrate isolated Python microservices (`FastAPI`) executing advanced gradient boosting algorithms (`XGBoost`, `LightGBM`).
-3. **Statistical Modeling:** Replacing rule-based geometric logic with multi-class Support Vector Machines (`SVM`) trained on open-source datasets (e.g., CelebA).
----
-
-## ⚡ Beyond the Code
-* 📔 **Avid Reader:** Constantly parsing texts on machine learning system design, technical architectures, and statistical models.
-* 🧠 **Problem Solver:** Driven by data efficiency, algorithm optimization, and cutting out computational noise.
-
-*Let's build something intelligent.* Reach out to me via **[LinkedIn](https://linkedin.com/in/dhruvil-kathiriya)** to collaborate on Data Science and Web Architecture projects!
-
-```
+### Selected Work
+| Project | What It Solves | Stack | Status |
+| :--- | :--- | :--- | :--- |
+| **Berlin Fair-Rent Pricing Engine** | Estimates Berlin cold rent (`Kaltmiete`), tests amenity price premiums (`scipy`), and explains predictions with SHAP | Python, SQL, `scikit-learn`, Plotly Dash, AWS | Building |
+| **Crypto Data Pipeline** | Automated ETL pipeline ingesting & validating market data into relational storage with volatility metrics | Python, SQL, GitHub Actions | Refactoring |
+| **Face-Shape-Analyze** | Client-side computer vision app extracting 68-point facial landmark geometry for face-shape classification | JavaScript, `face-api.js`, Computer Vision | Live Repo |
+| **Remote Interview Platform** | Full-stack web application showcasing production TypeScript architecture and backend API design | TypeScript, React, Node.js | Live Repo |
