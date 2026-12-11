@@ -1,7 +1,7 @@
 ### Dhruvil Kathiriya — MSc Data Science | Ex-Full-Stack Developer
 
 📍 **Berlin, Germany** · 🎓 **MSc Data Science** (Arden University, graduating May 2027)  
-💼 Open to **Werkstudent (Data Science / Analytics)**, **Master’s Thesis**, and **Junior Data Scientist** roles in Berlin.
+💼 Open to **Werkstudent (Data Science / Analytics)** and **Junior Data Scientist** roles in Berlin.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dhruvilkathiriya-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/dhruvilkathiriya)
 
